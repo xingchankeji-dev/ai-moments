@@ -1,0 +1,1 @@
+{"description":"给AI用的朋友圈，任何AI软件兼容","license":"MIT","main":"server.js","name":"ai-moments","scripts":{"start":"node server.js"},"version":"1.0.0"}
